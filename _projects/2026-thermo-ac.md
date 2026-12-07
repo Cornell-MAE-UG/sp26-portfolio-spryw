@@ -1,6 +1,6 @@
 ---
 layout: project
-title: R-1234yf Automobile Air Conditioning Design
+title: R-1234yf Automobile Air Conditioning
 description: Thermodynamics problem to calculate the effects of changing an automative air conditioning system to R-1234yf from R-134a.
 technologies: [Thermodyanmics]
 image: /assets/images/air_conditioner.jpg
